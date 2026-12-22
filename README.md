@@ -23,7 +23,7 @@
   <br>
   Plataforma full-stack desplegada con <b>React + Vite</b> (Vercel) y <b>Django REST</b> (Render + Neon). Incluye sistema de fidelización con ruleta y notificaciones push con Service Workers y VAPID.
   <br><br>
-  🔗 <a href="https://github.com/EntCookie/Katita-Studio">Ver repositorio (privado)</a> · <a href="https://katita-studio.vercel.app">Ver sitio en vivo</a>
+  🔗 <a href="https://github.com/EntCookie/Katita-Studio">Ver repositorio (privado)</a>
 </details>
 
 <details>
