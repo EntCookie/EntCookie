@@ -3,20 +3,18 @@
   <p>Estudiante de Ingeniería en Computación · Desarrollador Full-Stack · Chile</p>
 </div>
 
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EntCookie&color=a855f7&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EntCookie&show_icons=true&hide_border=true&bg_color=00000000&title_color=c084fc&icon_color=67e8f9&text_color=e5e7eb&ring_color=c084fc" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EntCookie&custom_title=EntCookie%27s+GitHub+Stats&show_icons=true&hide_border=true&bg_color=00000000&title_color=c084fc&icon_color=67e8f9&text_color=e5e7eb&ring_color=c084fc" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EntCookie&layout=compact&hide_border=true&bg_color=00000000&title_color=c084fc&text_color=e5e7eb" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=EntCookie&hide_border=true&background=00000000&ring=c084fc&fire=c084fc&currStreakLabel=67e8f9&sideLabels=c084fc&currStreakNum=67e8f9&sideNums=c084fc&dates=9ca3af&stroke=4b5563" alt="GitHub Streak" />
 </p>
-
 
 ## 🚀 Featured Work
 
@@ -71,8 +69,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
   <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" />
-  
 </p>
 
 ---
-
