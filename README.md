@@ -7,7 +7,7 @@
 
 ### Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,django,python,js,mysql,sqlite,docker,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,vite,django,python,js,mysql,sqlite,git&theme=dark" />
 </p>
 
 ### Proyectos destacados
